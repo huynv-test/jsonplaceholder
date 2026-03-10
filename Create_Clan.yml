@@ -6,6 +6,14 @@ info:
 http:
   method: POST
   url: "{{base_url}}/posts"
+  body:
+    type: json
+    data: |-
+      {
+        "title": "Clan Anh Em Sieu Nhan",
+        "body": "Clan dành cho người chơi trên level 50",
+        "userId": 1
+      }
   auth: inherit
 
 settings:
